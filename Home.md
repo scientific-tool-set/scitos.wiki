@@ -53,7 +53,7 @@ Via _File_ → _Export To_ you can export your project to HTML, which can be dis
 15. I am getting the error message: “The produced file could not be validated and might be corrupted”. Why does this happen?   
 Whenever you save your project, the file is read in again and compared with your open project. In the rare case that there are differences detected, it will show this message. This may happen because the saving process has failed (e.g. when removing your memory stick too early) and you should try to save it again at another place.
 16. I have another question that is not in the FAQ / I have found a bug / I have other problems with the tool. What can I do?   
-You can reach us through the GitHub Issue Tracker or send an email to carsten.englert@hermeneutix.org
+You can reach us through the [GitHub Issue Tracker](https://github.com/scientific-tool-set/scitos/issues) or send an email to carsten.englert@hermeneutix.org
 17. I would like to have another feature implemented / I would like to add a feature myself. What can I do?   
-As this is a free and open source software, you are welcome to share your ideas about additional features or even whole modules/tools that are in dire need of being created – via the GitHub Issue Tracker. Or you can just add those features/modules yourself and create a pull request.
+As this is a free and open source software, you are welcome to share your ideas about additional features or even whole modules/tools that are in dire need of being created – via the [GitHub Issue Tracker](https://github.com/scientific-tool-set/scitos/issues). Or you can just add those features/modules yourself and create a pull request.
 Input of any kind is appreciated.
