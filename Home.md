@@ -46,7 +46,7 @@ Your scoring will automatically be tallied into a table on your project’s tab.
 _Detail sequence_ lists all detail categories in their assigned order for each interview. _Detail pattern_ lists all detail category combination of two or three categories and their number of occurrences for each interview. Both analyses might be useful for questions addressing category switching within the interview.
 12. How can I export my results?   
 There is an _Export to Spreadsheet_ button on your results page that will generate an ODS spreadsheet. You can also use _File_ → _Export To_ → _Spreadsheet (only Results)_ for the same output.
-13. I exported my results to an ODS spreadsheet but it won_t open in MS Excel. What can I do?   
+13. I exported my results to an ODS spreadsheet but it won't open in MS Excel. What can I do?   
 This can happen due to compatibility problems between the ODS format and MS Excel. Newer versions of MS Excel should be able to open ODF documents (possibly after confirming to trust the content of the workbook). Otherwise, you can download Libre Office or Open Office for free or copy your result table with CTRL+C (or CMD+C under Mac OS X). As a free Open Source tool, we are favoring the Open Document standard over proprietary formats.
 14. How can I print my scored interviews?   
 Via _File_ → _Export To_ you can export your project to HTML, which can be displayed by any modern Web Browser. They also allow you to print it from there. Beware that the printed version is much simpler than the displayed one.
