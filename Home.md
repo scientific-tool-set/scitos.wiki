@@ -57,3 +57,5 @@ You can reach us through the [GitHub Issue Tracker](https://github.com/scientifi
 17. I would like to have another feature implemented / I would like to add a feature myself. What can I do?   
 As this is a free and open source software, you are welcome to share your ideas about additional features or even whole modules/tools that are in dire need of being created – via the [GitHub Issue Tracker](https://github.com/scientific-tool-set/scitos/issues). Or you can just add those features/modules yourself and create a pull request.
 Input of any kind is appreciated.
+18. How can I stay updated on new releases, features and events of SciToS?   
+You are welcome to follow us on [Twitter](https://twitter.com/SciToS_HmX). 
