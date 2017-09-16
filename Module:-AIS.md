@@ -1,4 +1,4 @@
-## Module: AIS – Autobiographical Interview Scoring
+## Autobiographical Interview Scoring
 ### Background
 The Autobiographical Interview is a method to tease apart the forms of memory that contribute to a participant’s description of a remembered past event. Discrete units of information are parsed and classified as either internal (episodic: event, place, time, perceptual, emotion/thought) or external (semantic, generic event, other episodic event, repetition, other) detail types. It is a useful instrument for quantifying personal remote memory retrieval e.g. in younger/older adults or in patients (see [Aging and autobiographical memory; Levine et al. 2002](http://www.ncbi.nlm.nih.gov/pubmed/12507363)). Completing this scoring in the traditional paper-based manner is prone to errors and requires additional effort for further processing and regarding compliance. The AIS tool allows interview scoring in a digital format that enables automated tallying of details, digital storage of scored transcripts, and easier exchange of produced files.
 
