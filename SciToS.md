@@ -14,7 +14,7 @@ For details on the individual modules check out their respective Wiki pages :
 The appearance and behavior of SciToS can be customized to a certain extent via the main menu item File > Preferences (if you are using Mac OS X, you will find the preferences option in the usual application menu).
 
 * **Java Swing Look and Feel**: this affects the visual presentation of the whole application (you could call this a "Theme"), the available options depend on your computer's operating system.
-* ** Maximum number of undo operations**: in the background, every action creates a complete copy of your progress that you can revert back to via undo/redo in the menu or tool bar. The number entered here determines how many of those copies are remembered, i.e. available for you to revert back to. **Beware** that every copy takes up some memory. If you enter a too high number, this can slow down SciToS and make it unusable (especially on bigger projects).
+* **Maximum number of undo operations**: in the background, every action creates a complete copy of your progress that you can revert back to via undo/redo in the menu or tool bar. The number entered here determines how many of those copies are remembered, i.e. available for you to revert back to. **Beware** that every copy takes up some memory. If you enter a too high number, this can slow down SciToS and make it unusable (especially on bigger projects).
 * **Translation of the User Interface**: you can chose either "English" or "German" as those are (currently) the only language options we provide; or let the application itself determine your "System Language". The latter basically checks whether your computer is set to a "German" locale and otherwise falls-back on "English".
 
 ### FAQ
