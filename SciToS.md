@@ -10,6 +10,13 @@ For details on the individual modules check out their respective Wiki pages :
 * **[Module: AIS](https://github.com/scientific-tool-set/scitos/wiki/Module:-AIS) – Autobiographical Interview Scoring** (categorization of text tokens/blocks)
 * **[Module: HmX](https://github.com/scientific-tool-set/scitos/wiki/Module:-HmX) – HermeneutiX** (syntactic and semantic structure analysis of texts)
 
+### Preferences
+The appearance and behavior of SciToS can be customized to a certain extent via the main menu item File > Preferences (if you are using Mac OS X, you will find the preferences option in the usual application menu).
+
+* **Java Swing Look and Feel**: this affects the visual presentation of the whole application (you could call this a "Theme"), the available options depend on your computer's operating system.
+* ** Maximum number of undo operations**: in the background, every action creates a complete copy of your progress that you can revert back to via undo/redo in the menu or tool bar. The number entered here determines how many of those copies are remembered, i.e. available for you to revert back to. **Beware** that every copy takes up some memory. If you enter a too high number, this can slow down SciToS and make it unusable (especially on bigger projects).
+* **Translation of the User Interface**: you can chose either "English" or "German" as those are (currently) the only language options we provide; or let the application itself determine your "System Language". The latter basically checks whether your computer is set to a "German" locale and otherwise falls-back on "English".
+
 ### FAQ
 1. How do I start SciToS?   
 Download the zipped version under <https://github.com/scientific-tool-set/scitos/releases>, unpack it, and double-click the _scitos.jar_ file in the main folder to start the application.
