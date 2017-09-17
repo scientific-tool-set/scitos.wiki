@@ -1,8 +1,14 @@
 ## SciToS
-The Scientific Tool Set is (planned to be) a collection of helpful tools for the scientific context. By automating (parts of) recurring tasks, SciToS aims to:
-* improve the outcome’s quality (Validation)
-* save valuable time by simplifying the underlying process (Automation)
-* enable further processing and security of sensitive data via digital storage (XML file format)
+The Scientific Tool Set is (planned to be) a collection of helpful tools for the scientific context. By automating (parts of) recurring tasks and/or enforcing a uniform notation, SciToS aims to:
+* improve the outcome’s quality (Validation),
+* save valuable time by simplifying the underlying process (Automation),
+* cater for varying approaches and methodologies (Configurability),
+* enable further processing (and security of sensitive data) via digital storage (XML file format), and
+* offer adaptable font sizes for most texts in favor of projector usage (Teaching and Learning Aid).
+
+For details on the individual modules check out their respective Wiki pages :
+* **[Module: AIS](https://github.com/scientific-tool-set/scitos/wiki/Module:-AIS) – Autobiographical Interview Scoring** (categorization of text tokens/blocks)
+* **[Module: HmX](https://github.com/scientific-tool-set/scitos/wiki/Module:-HmX) – HermeneutiX** (syntactic and semantic structure analysis of texts)
 
 ### FAQ
 1. How do I start SciToS?   
@@ -14,5 +20,5 @@ You can reach us through the [GitHub Issue Tracker](https://github.com/scientifi
 4. I would like to have another feature implemented / I would like to add a feature myself. What can I do?   
 As this is a free and open source software, you are welcome to share your ideas about additional features or even whole modules/tools that are in dire need of being created – via the [GitHub Issue Tracker](https://github.com/scientific-tool-set/scitos/issues). Or you can just add those features/modules yourself and create a pull request.
 Input of any kind is appreciated.
-5. How can I stay updated on new SciToS releases, features and events?   
-You are welcome to follow us on [Twitter](https://twitter.com/SciToS_HmX) or come back here at any time. 
+5. How can I stay updated on new SciToS releases and features?   
+You are welcome to follow us on [Twitter](https://twitter.com/SciToS_HmX) or keep a look out on our [Releases Page](https://github.com/scientific-tool-set/scitos/releases) or [Issue Tracker](https://github.com/scientific-tool-set/scitos/issues).
